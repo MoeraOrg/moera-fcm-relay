@@ -44,6 +44,8 @@
   "instant-summary.story.posting-media-reaction-failed": "Nie udało się zareagować na media w poście {node} {heading}",
   "instant-summary.story.posting-post-task-failed": "Nie udało się dodać Twojego posta do bloga {node}",
   "instant-summary.story.posting-reaction-task-failed": "Nie udało się zareagować na post {node} {heading}",
+  "instant-summary.story.posting-referred": "{sharings} {count, plural, =1 {{gender, select, female {wspomniała} other {wspomniał}}} other {wspomnieli}} o twoim wpisie {heading} {count, plural, =1 {w swoim wpisie {referenceHeading}} other {w swoich wpisach}}",
+  "instant-summary.story.posting-shared": "{sharings} {count, plural, =1 {{gender, select, female {udostępniła} other {udostępnił}}} other {udostępnili}} twój wpis {heading}",
   "instant-summary.story.posting-subscribe-task-failed": "Nie udało się zapisać subskrypcji komentarzy do posta {heading} w {node}",
   "instant-summary.story.posting-updated": "{node} zaktualizował swój post {heading}",
   "instant-summary.story.posting-update-task-failed": "Nie udało się opublikować Twojego posta {heading} na blogu {node}",

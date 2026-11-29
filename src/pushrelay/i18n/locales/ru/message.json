@@ -44,6 +44,8 @@
   "instant-summary.story.posting-media-reaction-failed": "Не удалось подписать реакцию на картинку в посте {node} {heading}",
   "instant-summary.story.posting-post-task-failed": "Не удалось добавить ваш пост в блог {node}",
   "instant-summary.story.posting-reaction-task-failed": "Не удалось подписать реакцию на пост {node} {heading}",
+  "instant-summary.story.posting-referred": "{sharings} {count, plural, =1 {{gender, select, female {упомянула} other {упомянул}}} other {упомянули}} ваш пост {heading} {count, plural, =1 {в своём посте {referenceHeading}} other {в своих постах}}",
+  "instant-summary.story.posting-shared": "{sharings} {count, plural, =1 {{gender, select, female {поделилась} other {поделился}}} other {поделились}} вашим постом {heading}",
   "instant-summary.story.posting-subscribe-task-failed": "Не удалось подписаться на комментарии к посту {node} {heading}",
   "instant-summary.story.posting-updated": "{node} {nodeGender, select, female {обновила} other {обновил}} свой пост {heading}",
   "instant-summary.story.posting-update-task-failed": "Не удалось подписать ваш пост {heading} в блоге {node}",

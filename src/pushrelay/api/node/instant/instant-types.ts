@@ -26,6 +26,8 @@ import {
     buildPostingMediaReactionFailedSummary,
     buildPostingPostTaskFailedSummary,
     buildPostingReactionTaskFailedSummary,
+    buildPostingReferredSummary,
+    buildPostingSharedSummary,
     buildPostingSubscribeTaskFailedSummary,
     buildPostingUpdatedSummary,
     buildPostingUpdateTaskFailedSummary,
@@ -58,7 +60,7 @@ interface InstantTarget {
 type InstantTargetSupplier = (story: StoryInfo ) => InstantTarget;
 
 
-type SheriffField = "posting" | "comment" | "comments";
+type SheriffField = "posting" | "references" | "comment" | "comments";
 
 interface InstantTypeDetails {
     color?: string;
@@ -436,6 +438,19 @@ const INSTANT_TYPES: Record<StoryType, InstantTypeDetails> = {
             nodeName: story.remoteNodeName ?? REL_HOME,
             href: ut`/post/${story.remotePostingId}`
         })
+    },
+    "posting-shared": {
+        color: "#0a58ca",
+        icon: "ms_repeat",
+        summary: (data, homeOwnerName, t) => buildPostingSharedSummary(data, t),
+        target: story => ({nodeName: story.summaryNodeName ?? REL_HOME, href: ut`/?before=${story.remoteStoryMoment}`})
+    },
+    "posting-referred": {
+        color: "#0a58ca",
+        icon: "ms_repeat",
+        summary: (data, homeOwnerName, t) => buildPostingReferredSummary(data, t),
+        target: story => ({nodeName: story.remoteNodeName ?? REL_HOME, href: ut`/post/${story.remotePostingId}`}),
+        sheriffFields: ["posting", "references"]
     },
 };
 

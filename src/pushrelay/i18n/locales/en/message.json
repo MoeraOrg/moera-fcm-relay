@@ -44,6 +44,8 @@
   "instant-summary.story.posting-media-reaction-failed": "Failed to sign a reaction to a media in {node} post {heading}",
   "instant-summary.story.posting-post-task-failed": "Failed to add your post to {node} blog",
   "instant-summary.story.posting-reaction-task-failed": "Failed to sign a reaction to {node} post {heading}",
+  "instant-summary.story.posting-referred": "{sharings} mentioned your post {heading} in their {count, plural, =1 {post {referenceHeading}} other {posts}}",
+  "instant-summary.story.posting-shared": "{sharings} shared your post {heading}",
   "instant-summary.story.posting-subscribe-task-failed": "Failed to subscribe to comments to {node} post {heading}",
   "instant-summary.story.posting-updated": "{node} updated their post {heading}",
   "instant-summary.story.posting-update-task-failed": "Failed to sign your post {heading} in {node} blog",
