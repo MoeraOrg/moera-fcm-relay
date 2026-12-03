@@ -13,7 +13,7 @@
     "i18next-icu": "^2.4.4",
     "intl-messageformat": "^11.2.14",
     "json-rpc-2.0": "^1.7.1",
-    "moeralib": "^0.19.1",
+    "moeralib": "^0.19.4",
     "pg": "^8.23.0",
     "pg-hstore": "^2.3.4",
     "reflect-metadata": "^0.2.2",
@@ -34,5 +34,9 @@
     "@types/express": "^5.0.6",
     "@types/node": "^25.5.0",
     "typescript": "^5.9.3"
+  },
+  "allowScripts": {
+    "@firebase/util": true,
+    "protobufjs@7.6.5": true
   }
 }
