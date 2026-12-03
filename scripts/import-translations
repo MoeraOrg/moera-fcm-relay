@@ -1,0 +1,41 @@
+#!/bin/bash
+set -euo pipefail
+shopt -s nullglob
+
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
+locales_dir=../src/pushrelay/i18n/locales
+export_dir=$(mktemp -d "${TMPDIR:-/tmp}/moera-tolgee-export.XXXXXX")
+trap 'rm -rf -- "$export_dir"' EXIT
+
+tolgee pull \
+    --project-id 1120 \
+    --format JSON_TOLGEE \
+    --path "$export_dir/download" \
+    --delimiter '' \
+    --file-structure-template '{languageTag}.json'
+
+translations=("$export_dir"/download/*.json)
+if (( ${#translations[@]} == 0 )); then
+    echo 'Tolgee did not export any translation files.' >&2
+    exit 1
+fi
+
+# Validate and filter all catalogs before replacing any existing files.
+for file in "${translations[@]}"; do
+    name=${file##*/}
+    jq -e '
+        with_entries(select(
+            .key == "new-posts-newsfeed"
+            or (.key | startswith("instant-summary.") or startswith("feed-title."))
+        ))
+        | if length == 0 then error("No push translation keys found") else . end
+    ' "$file" > "$export_dir/$name"
+done
+
+for file in "${translations[@]}"; do
+    name=${file##*/}
+    locale=${name%.json}
+    echo "Updating $locale"
+    mkdir -p -- "$locales_dir/$locale"
+    cp -- "$export_dir/$name" "$locales_dir/$locale/message.json"
+done

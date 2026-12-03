@@ -12,6 +12,9 @@ const LANGUAGE_RESOURCES = {
     en: {
         message: message_en
     },
+    he: {
+        message: message_he
+    },
     pl: {
         message: message_pl
     },
@@ -23,7 +26,7 @@ const LANGUAGE_RESOURCES = {
     }
 };
 
-const LANGUAGES_SUPPORTED: string[] = ["en", "pl", "ru", "uk"];
+const LANGUAGES_SUPPORTED: string[] = ["en", "he", "pl", "ru", "uk"];
 
 export function tGender(gender: string | null | undefined): string {
     return gender != null ? gender.toLowerCase() : "";
