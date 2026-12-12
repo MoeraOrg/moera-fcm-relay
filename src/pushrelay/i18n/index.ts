@@ -2,6 +2,7 @@ import i18n from 'i18next';
 import ICU from 'i18next-icu';
 
 import message_en from "pushrelay/i18n/locales/en/message.json";
+import message_he from "pushrelay/i18n/locales/he/message.json";
 import message_pl from "pushrelay/i18n/locales/pl/message.json";
 import message_ru from "pushrelay/i18n/locales/ru/message.json";
 import message_uk from "pushrelay/i18n/locales/uk/message.json";

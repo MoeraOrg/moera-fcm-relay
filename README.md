@@ -8,9 +8,7 @@
 
 ## Installation instructions
 
-1. As prerequisites, you need to have Node.js 18+ and PostgreSQL 12+
-   installed. In all major Linux distributions, you can install them from
-   the main package repository.
+1. Install Node.js 24.24.0 or later and PostgreSQL 12 or later.
 2. Create a PostgreSQL user `<username>` with password `<password>` and
    an empty database `<dbname>` owned by this user (see
    [detailed instructions][1]).
