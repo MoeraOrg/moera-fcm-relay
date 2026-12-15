@@ -5,7 +5,7 @@
   "instant-summary.and": "i",
   "instant-summary.and-others": "{count, plural, one {i {count} inna {count} {count, plural, one {osoba} other {osoby}}} few {i {count} inni {count} {count, plural, one {osoba} other {osoby}}} other {i {count} innych {count} {count, plural, one {osoba} other {osoby}}}}",
   "instant-summary.blocked-comment": "komentowanie",
-  "instant-summary.blocked-period": "{days, plural, other {na '{days} {days, plural, one {dzień} few {dni} many {dni}}'}}",
+  "instant-summary.blocked-period": "{days, plural, one {na {days} dzień} other {na {days} dni} }",
   "instant-summary.blocked-reaction": "dodawanie reakcji do",
   "instant-summary.blocked-reaction-and-comment": "komentowanie i dodawanie reakcji do",
   "instant-summary.in-node-blog": "blog {node}",
