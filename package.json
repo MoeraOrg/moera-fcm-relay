@@ -16,7 +16,7 @@
     "i18next-icu": "^2.7.1",
     "intl-messageformat": "^12.2.1",
     "json-rpc-2.0": "^1.8.1",
-    "moeralib": "^0.19.4",
+    "moeralib": "^0.19.5",
     "pg": "^8.23.1",
     "pg-hstore": "^2.3.4",
     "reflect-metadata": "^0.2.2",
