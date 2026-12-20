@@ -1,6 +1,6 @@
 {
   "name": "moera-fcm-relay",
-  "version": "0.8.2",
+  "version": "0.8.3",
   "private": true,
   "engines": {
     "node": ">=24.24.0"
@@ -31,6 +31,7 @@
     "build": "scripts/build",
     "compile": "tsc",
     "import-api": "scripts/import-api",
+    "import-translations": "scripts/import-translations",
     "build-container": "podman build . -f Containerfile -t moera-fcm-relay"
   },
   "devDependencies": {
