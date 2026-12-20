@@ -29,7 +29,6 @@
   "scripts": {
     "start": "scripts/start",
     "build": "scripts/build",
-    "compile": "tsc",
     "import-api": "scripts/import-api",
     "import-translations": "scripts/import-translations",
     "build-container": "podman build . -f Containerfile -t moera-fcm-relay"

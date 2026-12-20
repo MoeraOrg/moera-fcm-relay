@@ -2,8 +2,11 @@
 
 [ -d target/ ] && rm -r target/
 
+echo 'Installing dependencies...'
+npm ci || exit 1
+
 echo 'Compiling TypeScript...'
-npm run compile || exit 1
+./node_modules/.bin/tsc || exit 1
 
 echo 'Copying files...'
 find src/ -type f -not -name '*.ts' | \
