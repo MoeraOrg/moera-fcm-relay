@@ -1,6 +1,6 @@
 {
   "name": "moera-fcm-relay",
-  "version": "0.8.3",
+  "version": "0.8.4-SNAPSHOT",
   "private": true,
   "engines": {
     "node": ">=24.24.0"
@@ -36,7 +36,7 @@
   "devDependencies": {
     "@types/express": "^5.0.6",
     "@types/node": "^24.19.5",
-    "typescript": "^5.9.3"
+    "typescript": "^7.1.2"
   },
   "allowScripts": {
     "@firebase/util": true,
